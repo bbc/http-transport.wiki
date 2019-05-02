@@ -1,6 +1,7 @@
 ## Version 3 
 ### Typescript migration 
 - [ ] Migrate to Typescript
+- [ ] Optionally prefer IPv6 addresses
 
 ### Middlware 
 - [ ] Consider making `toError` an optional default middleware
@@ -12,3 +13,4 @@
 ## Version 4
 - [ ] Add Rest interface
 - [ ] Consider response object to be compatible with a Node Http response objects interface (needs analysis) 
+- [ ] Consider switching default http client (currently `request`) or write additional `Transports` supporting alternative clients
