@@ -1,7 +1,7 @@
 ## Version 3 
 ### Typescript migration 
 - [ ] Migrate to Typescript
-- [ ] Optionally [prefer IPv6 addresses](https://github.com/bbc/http-transport/issues/30)
+- [x] Optionally [prefer IPv6 addresses](https://github.com/bbc/http-transport/issues/30)
 
 ### Middlware 
 - [ ] Consider making `toError` an optional default middleware
